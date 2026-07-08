@@ -45,6 +45,11 @@ evaluations_batch_*.json
 final_report.json
 patentes_viabilidade.csv
 
+# Claude Code config (keep tracked despite *.json above)
+!.mcp.json
+!.claude/settings.json
+.claude/settings.local.json
+
 # OS
 .DS_Store
 Thumbs.db
